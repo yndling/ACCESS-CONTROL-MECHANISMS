@@ -1,0 +1,7 @@
+policy_module(demo_policy, 1.0)
+
+# Allow httpd_t to read /var/log only (restrictive)
+allow httpd_t var_log_t:file { read getattr };
+
+# Deny httpd_t write to /etc (example violation for demo)
+dontaudit httpd_t etc_t:dir write;

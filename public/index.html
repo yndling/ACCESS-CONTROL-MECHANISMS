@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>RBAC JWT Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>RBAC with JWT Demo</h1>
+    
+    <div id="login-section">
+      <h2>Login / Register</h2>
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <select id="role">
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+      </select>
+      <button onclick="register()">Register</button>
+      <button onclick="login()">Login</button>
+    </div>
+    
+    <div id="token-section" style="display:none;">
+      <p>Token: <span id="token"></span></p>
+      <p>Role: <span id="role-display"></span></p>
+      <button onclick="testPublic()">Public API</button>
+      <button onclick="testUser()">User API</button>
+      <button onclick="testAdmin()">Admin API</button>
+      <button onclick="logout()">Logout</button>
+    </div>
+    
+    <div id="result"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
+
